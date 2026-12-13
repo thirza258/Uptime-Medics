@@ -1,0 +1,208 @@
+{
+  "ui": {
+    "header": {
+      "brand": "Uptime Medics",
+      "tagline": "Pantau uptime minimalist dan cepat"
+    },
+    "nav": {
+      "community": "Komunitas",
+      "dashboard": "Dashboard",
+      "courses": "Kursus"
+    },
+    "auth_actions": {
+      "login": "Masuk",
+      "register": "Daftar"
+    }
+  },
+  "landing": {
+    "stats": {
+      "public_monitors": "Monitor publik",
+      "up": "Atas",
+      "down": "Bawah",
+      "checks_performed": "Pengecekan yang dilakukan"
+    },
+    "recent": {
+      "title": "Pengiriman terbaru Anda",
+      "forget": "Lupa"
+    },
+    "community_watch": {
+      "title": "Pengawasan Komunitas",
+      "refresh_status": "10 target dipantau secara acak · otomatis juggling setiap 10 detik"
+    },
+    "learn": {
+      "title": "Buat website lebih stabil",
+      "cta": "Lihat kursus →",
+      "hint": "Pelajaran praktis untuk VPS, cloud, dan self-hosting, plus Cloudflare Tunnel dan Nginx dengan Certbot. Buka any monitor untuk membandingkan 24 jam, 7 hari, atau 30 hari terakhir."
+    }
+  },
+  "dashboard": {
+    "title": "Monitor Saya",
+    "hint": "Prihat untuk akun Anda",
+    "empty": "Anda belum memiliki monitor. Tambahkan di bawahnya — ini akan prihat untuk akun Anda."
+  },
+  "courses": {
+    "eyebrow": "Panduan uptime",
+    "title": "Tetap website Anda berjalan.",
+    "intro": "Pelajari cara mencegah kegagalan umum, pulih lebih cepat, dan mengukur hasil. Lima kursus praktis mengajak Anda dari satu server ke penyebaran yang lebih tahan terhadap kegagalan.",
+    "meta": {
+      "free": "5 kursus gratis",
+      "level": "Pemula → Menengah",
+      "start": "Terapkan pembelajaran →"
+    },
+    "catalog": {
+      "vps": {
+        "number": "01 / VPS",
+        "title": "Maintain VPS running",
+        "description": "Service recovery, capacity & safe releases",
+        "lessons": "3 lessons · 25 min with practice →"
+      },
+      "cloud": {
+        "number": "02 / Cloud",
+        "title": "Design for failure",
+        "description": "Health checks, redundancy & recovery",
+        "lessons": "3 lessons · 25 min with practice →"
+      },
+      "self_hosting": {
+        "number": "03 / Self hosting",
+        "title": "Make home hosting reliable",
+        "description": "Power, containers & tested backups",
+        "lessons": "3 lessons · 25 min with practice →"
+      },
+      "cloudflare_tunnel": {
+        "number": "04 / Networking",
+        "title": "Set up Cloudflare Tunnel",
+        "description": "A stable public hostname for your service",
+        "lessons": "3 lessons · 20 min with practice →"
+      },
+      "nginx_certbot": {
+        "number": "05 / HTTPS",
+        "title": "Nginx + Certbot on a VPS",
+        "description": "Reverse proxy, certificates & renewal",
+        "lessons": "3 lessons · 30 min with practice →"
+      }
+    },
+    "summary": {
+      "vps": {
+        "title": "Keep a VPS running",
+        "hint": "Service recovery, capacity, and safe releases"
+      },
+      "cloud": {
+        "title": "Design for failure",
+        "hint": "Health checks, redundancy, and recovery"
+      },
+      "self_hosting": {
+        "title": "Make home hosting reliable",
+        "hint": "Power, containers, and tested backups"
+      },
+      "cloudflare_tunnel": {
+        "title": "Set up Cloudflare Tunnel",
+        "hint": "Publish an app on a VPS or home server"
+      },
+      "nginx_certbot": {
+        "title": "Nginx + Certbot on a VPS",
+        "hint": "Serve a public HTTPS site and test certificate renewal"
+      }
+    },
+    "course_complete": "Tandai selesai"
+  },
+  "login": {
+    "title": "Selamat datang kembali",
+    "tabs": {
+      "login": "Masuk",
+      "register": "Daftar"
+    },
+    "fields": {
+      "email": "Email",
+      "password": "Kata sandi"
+    },
+    "submit": "Masuk",
+    "hint": "Kata sandi di-hash dengan argon2id. Sesi Anda adalah HTTP-only cookie.",
+    "why_register": "Mengapa daftar?",
+    "checklist": {
+      "private_monitors": "Monitor privat, tersembunyi dari pengawasan komunitas",
+      "pause_edit_delete": "Jeda, edit dan hapus dari dashboard",
+      "email_alerts": "Email alert ketika target turun, dan ketika pulih",
+      "history": "30 hari riwayat pemeriksaan daripada 48 jam"
+    },
+    "prefer_anonymous": "Tidak ingin daftar? Pantau secara anonim dari landing page."
+  },
+  "privacy": {
+    "title": "Kebijian Privasi",
+    "intro": "Pelajari cara Uptime Medics melindungi data pemantauan Anda dengan isolasi self-hosted penuh.",
+    "platform": "100% Platform Self-Hosted Penuh:",
+    "platform_desc": "Uptime Medics sepenuhnya self-hosted pada infrastruktur pribadi. Data Anda tidak pergi manapun: log probe, target URL, health states, dan detail pengguna tidak pernah dijual, dibagikan, atau dikirim ke external data brokers atau telemetry clouds.",
+    "effective_date": "Tanggal Efektif: 1 November 2026 · Versi 1.1",
+    "sections": {
+      "overview": {
+        "title": "1. Overview & Local Data Boundary",
+        "desc": "Uptime Medics menjadwalkan otomatik probe scheduler dan local SQLite/PostgreSQL storage. All probe pings, HTTP head checks, and response timing calculations originate and terminate strictly on our self-hosted servers."
+      },
+      "monitors": {
+        "title": "2. Monitored Targets & Anonymity",
+        "items": {
+          "anonymous": "Anonymous Monitors: Public monitors created on the landing page maintain 48 hours of check history visible on the public dashboard.",
+          "registered": "Registered Accounts: Optional accounts store your email and argon2id password hash for private monitors, alerts, and 30-day incident retention.",
+          "no_cookies": "No Invasive Cookies: We only issue a secure, HTTP-only session cookie for authenticated users. No advertising or third-party surveillance cookies exist."
+        }
+      },
+      "ai": {
+        "title": "3. No Artificial Intelligence / Third-Party AI Models",
+        "desc": "Uptime Medics does not utilize AI inference or external AI APIs. We do not dispatch target URLs, downtime metrics, or server logs to OpenRouter or any third-party AI provider. All probes and state machines operate with deterministic Rust code."
+      },
+      "deletion": {
+        "title": "4. Data Deletion",
+        "desc": "You can delete private monitors or request full account purge at any time from your dashboard."
+      },
+      "contact": {
+        "title": "5. Contact & Privacy Requests",
+        "desc": "For questions, inquiries, or data deletion requests regarding this self-hosted service, please contact us at nevatalapp@gmail.com."
+      }
+    }
+  },
+  "terms": {
+    "title": "Persyaratan Pengguna",
+    "intro": "Aturan dan persyaratan penggunaan yang mengatur Uptime Medics monitoring.",
+    "platform": "Self-Hosted Monitoring Infrastructure:",
+    "platform_desc": "Uptime Medics disediakan sebagai utilitas open-source, self-hosted. Dengan menjadwalkan pemeriksaan atau mendaftar monitor di sistem ini, Anda menyetujui aturan penggunaan ini.",
+    "effective_date": "Tanggal Efektif: 1 November 2026 · Versi 1.1",
+    "sections": {
+      "permitted": {
+        "title": "1. Penggunaan yang Diizinkan",
+        "desc": "Anda dapat merencanakan pemeriksaan uptime berkala terhadap domain dan layanan web yang Anda miliki atau memiliki izin untuk dipantau."
+      },
+      "prohibited": {
+        "title": "2. Pengecapan & Penyalahgunaan yang Dilarang",
+        "desc": "Anda harus setuju tidak menggunakan Uptime Medics untuk menargeti localhost loops, internal private IP ranges (SSRF protections are actively enforced), or conduct distributed denial-of-service (DDoS) amplification attacks against third-party systems."
+      },
+      "disclaimer": {
+        "title": "3. Penolakan Jaminan",
+        "desc": "Uptime Medics disediakan 'sebagaimana adanya' tanpa jaminan. Meskipun our probe scheduler berusaha untuk telemetri terus-menerus, kami tidak jaminan pengiriman alert tanpa gangguan atau nol false-positive downtime detection."
+      },
+      "modifications": {
+        "title": "4. Modifikasi & Penegakan",
+        "desc": "Kami berhak menghentikan atau permanen menghapus monitor misuse yang melanggar pedoman ini tanpa notifikasi sebelumnya."
+      },
+      "contact": {
+        "title": "5. Notifikasi Hukum & Kontak",
+        "desc": "Untuk inquiry terms, DMCA notices, atau abuse reports, silakan hubungi kami di nevatalapp@gmail.com."
+      }
+    }
+  },
+  "modals": {
+    "edit_monitor": "Edit Monitor",
+    "save_changes": "Simpan Perubahan",
+    "delete_monitor": "Hapus Monitor",
+    "logs_modal": "Riwayat Uptime",
+    "history_ranges": {
+      "24h": "24 jam",
+      "7d": "7 hari",
+      "30d": "30 hari"
+    }
+  },
+  "footer": {
+    "description": "Uptime Medics · Monitor publik menyimpan 48 jam riwayat · Incidents terbuka setelah 2 kegagalan consecutive ·",
+    "privacy_policy": "Kebijian Privasi",
+    "terms_of_service": "Persyaratan Pengguna",
+    "educational_purpose": "Proyek ini under nevatal.id untuk tujuan pendidikan."
+  }
+}

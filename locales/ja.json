@@ -1,0 +1,208 @@
+{
+  "ui": {
+    "header": {
+      "brand": "Uptime Medics",
+      "tagline": "高速・最小限の uptime モニタリング"
+    },
+    "nav": {
+      "community": "コミュニティ",
+      "dashboard": "ダッシュボード",
+      "courses": "コース"
+    },
+    "auth_actions": {
+      "login": "ログイン",
+      "register": "登録"
+    }
+  },
+  "landing": {
+    "stats": {
+      "public_monitors": "公開モニター",
+      "up": "上",
+      "down": "下",
+      "checks_performed": "実行されたチェック"
+    },
+    "recent": {
+      "title": "あなたの最近の提出",
+      "forget": "忘れる"
+    },
+    "community_watch": {
+      "title": "コミュニティウォッチ",
+      "refresh_status": "10 random monitored targets · auto-juggling every 10s"
+    },
+    "learn": {
+      "title": "より安定したウェブサイトを構築",
+      "cta": "コースを探す →",
+      "hint": "VPS、クラウドおよびセルフホスティングの実践的レッスン、さらに Cloudflare Tunnel と Nginx および Certbot. 任意のモニターを開いて、最後の 24 時間、7 日、または 30 日間を比較します。"
+    }
+  },
+  "dashboard": {
+    "title": "私のモニター",
+    "hint": "アカウントにプライベート",
+    "empty": "まだモニターがありません。下に一つ追加 — それはあなたのアカウントにプライベートになります。"
+  },
+  "courses": {
+    "eyebrow": "uptime フィールドガイド",
+    "title": "ウェブサイトを安定させましょう。",
+    "intro": "一般的なアウトエイジを防ぐ方法、より速くリカバリする方法、そして結果を測定する方法を学びます。5 つの実践的なコースはシングルサーバーからよりレジリエントなデプロイへとあなたを導きます。",
+    "meta": {
+      "free": "5 つの無料コース",
+      "level": "初級 → 中級",
+      "start": "学習を実践 →"
+    },
+    "catalog": {
+      "vps": {
+        "number": "01 / VPS",
+        "title": "VPS を稼働させる",
+        "description": "Service recovery, capacity & safe releases",
+        "lessons": "3 レッスン · 25 分で実践 →"
+      },
+      "cloud": {
+        "number": "02 / Cloud",
+        "title": "障害に備える",
+        "description": "Health checks, redundancy & recovery",
+        "lessons": "3 レッスン · 25 分で実践 →"
+      },
+      "self_hosting": {
+        "number": "03 / Self hosting",
+        "title": "ホームホスティングを信頼できるようにする",
+        "description": "Power, containers & tested backups",
+        "lessons": "3 レッスン · 25 分で実践 →"
+      },
+      "cloudflare_tunnel": {
+        "number": "04 / Networking",
+        "title": "Cloudflare Tunnel をセットアップ",
+        "description": "A stable public hostname for your service",
+        "lessons": "3 レッスン · 20 分で実践 →"
+      },
+      "nginx_certbot": {
+        "number": "05 / HTTPS",
+        "title": "VPS 上の Nginx + Certbot",
+        "description": "Reverse proxy, certificates & renewal",
+        "lessons": "3 レッスン · 30 分で実践 →"
+      }
+    },
+    "summary": {
+      "vps": {
+        "title": "VPS を稼働させる",
+        "hint": "Service recovery, capacity, and safe releases"
+      },
+      "cloud": {
+        "title": "障害に備える",
+        "hint": "Health checks, redundancy, and recovery"
+      },
+      "self_hosting": {
+        "title": "ホームホスティングを信頼できるようにする",
+        "hint": "Power, containers, and tested backups"
+      },
+      "cloudflare_tunnel": {
+        "title": "Cloudflare Tunnel をセットアップ",
+        "hint": "Publish an app on a VPS or home server"
+      },
+      "nginx_certbot": {
+        "title": "VPS 上の Nginx + Certbot",
+        "hint": "Serve a public HTTPS site and test certificate renewal"
+      }
+    },
+    "course_complete": "完了マーク"
+  },
+  "login": {
+    "title": "ようこそ戻って",
+    "tabs": {
+      "login": "ログイン",
+      "register": "登録"
+    },
+    "fields": {
+      "email": "メールアドレス",
+      "password": "パスワード"
+    },
+    "submit": "ログイン",
+    "hint": "パスワードは argon2id でハッシュされます。あなたのセッションは HTTP-only cookie です。",
+    "why_register": "なぜ登録?",
+    "checklist": {
+      "private_monitors": "プライベートモニター、コミュニティウォッチから隠されています",
+      "pause_edit_delete": "一時停止、編集、ダッシュボードから削除",
+      "email_alerts": "メールアラートがターゲットがダウンしたとき、および回復したとき",
+      "history": "30 日のチェック履歴の代わりに 48 時間"
+    },
+    "prefer_anonymous": "登録したくないですか？ランディングページから匿名でモニター。"
+  },
+  "privacy": {
+    "title": "プライバシーポリシー",
+    "intro": "Uptime Medics がどのように complete self-hosted の隔離であなたのモニタリングデータを保護しているかを学びます。",
+    "platform": "100% フルセルフホステッド プラットフォーム：",
+    "platform_desc": "Uptime Medics は完全 self-hosted 私有インフラストラクチャ上で実行されます。あなたのデータはどこにも行きません：プローブログ、ターゲットURL、健全状態、およびユーザー詳細は never sold、shared、または sent to external data brokers または telemetry clouds.",
+    "effective_date": "効力発生日: 2026 年 11 月 1 日 · バージョン 1.1",
+    "sections": {
+      "overview": {
+        "title": "1. 概要 & ローカルデータ境界",
+        "desc": "Uptime Medics 実行自動プローブスケジューラと local SQLite/PostgreSQL storage. All probe pings, HTTP head checks, and response timing calculations originate and terminate strictly on our self-hosted servers."
+      },
+      "monitors": {
+        "title": "2. 監視対象 & 匿名性",
+        "items": {
+          "anonymous": "Anonymous Monitors: Public monitors created on the landing page maintain 48 hours of check history visible on the public dashboard.",
+          "registered": "Registered Accounts: Optional accounts store your email and argon2id password hash for private monitors, alerts, and 30-day incident retention.",
+          "no_cookies": "No Invasive Cookies: We only issue a secure, HTTP-only session cookie for authenticated users. No advertising or third-party surveillance cookies exist."
+        }
+      },
+      "ai": {
+        "title": "3. AI 無し / サードパーティ AI モデル",
+        "desc": "Uptime Medics は AI 推理または外部 AI API を使用しません。我々はターゲット URL、ダウンタイム指標、またはサーバーログを OpenRouter または任何 third-party AI プロバイダーに.dispatch しません。すべてのプローブと状態マシンは確定性 Rust コードで動作します。"
+      },
+      "deletion": {
+        "title": "4. データ削除",
+        "desc": "いつでもダッシュボードからプライベートモニターを削除、またはフルアカウントクリーンアップをリクエストできます。"
+      },
+      "contact": {
+        "title": "5. お問い合わせ & プライバシーリクエスト",
+        "desc": "この self-hosted サービスに関する質問、問い合わせ、またはデータ削除リクエストの場合、please contact us at nevatalapp@gmail.com。"
+      }
+    }
+  },
+  "terms": {
+    "title": "利用規約",
+    "intro": "Uptime Medics 監視を規定するルールと可接受使用要件。",
+    "platform": "Self-Hosted Monitoring Infrastructure:",
+    "platform_desc": "Uptime Medics は open-source、self-hosted プロバイデユーティリティとして提供されます。チェジュールチェックをスケジュールしたり、このシステムでモニターに登録したりすることにより、您はこれらの可acceptable使用規則に同意したことになります。",
+    "effective_date": "効力発生日: 2026 年 11 月 1 日 · バージョン 1.1",
+    "sections": {
+      "permitted": {
+        "title": "1. 許可された使用",
+        "desc": "您可以安排周期性 uptime health checks 对 domains 和 web services 您拥有或有权限监控。"
+      },
+      "prohibited": {
+        "title": "2. 禁止探测 & 滥用",
+        "desc": "您严格同意 NOT を使用 Uptime Medics を target localhost loops、internal private IP ranges (SSRF protections are actively enforced)、or conduct distributed denial-of-service (DDoS) amplification attacks against third-party systems."
+      },
+      "disclaimer": {
+        "title": "3. 免責事項",
+        "desc": "Uptime Medics は 'as is' なしの保証で提供されています。our probe scheduler は continuous telemetry を目指していますが、uninterrupted alert delivery 或 zero false-positive downtime detection を保証しません。"
+      },
+      "modifications": {
+        "title": "4. 変更 & 実行",
+        "desc": "我々は abusive monitors violating these guidelines senza prior notification を一時停止または permanent 移除する権利を留保します。"
+      },
+      "contact": {
+        "title": "5. 法律お知らせ & コンタクト",
+        "desc": "terms inquiries、DMCA notices、または abuse reports の場合、please contact us at nevatalapp@gmail.com。"
+      }
+    }
+  },
+  "modals": {
+    "edit_monitor": "モニター編集",
+    "save_changes": "変更を保存",
+    "delete_monitor": "モニター削除",
+    "logs_modal": " uptime 履歴",
+    "history_ranges": {
+      "24h": "24 時間",
+      "7d": "7 日",
+      "30d": "30 日"
+    }
+  },
+  "footer": {
+    "description": "Uptime Medics · 公共モニターは 48 時間の履歴を保持 · Incidents open after 2 consecutive failures ·",
+    "privacy_policy": "プライバシーポリシー",
+    "terms_of_service": "利用規約",
+    "educational_purpose": "本プロジェクトは nevatal.id で教育目的です。"
+  }
+}

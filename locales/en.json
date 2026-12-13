@@ -1,0 +1,208 @@
+{
+  "ui": {
+    "header": {
+      "brand": "Uptime Medics",
+      "tagline": "Fast minimalist uptime monitoring"
+    },
+    "nav": {
+      "community": "Community",
+      "dashboard": "Dashboard",
+      "courses": "Courses"
+    },
+    "auth_actions": {
+      "login": "Login",
+      "register": "Register"
+    }
+  },
+  "landing": {
+    "stats": {
+      "public_monitors": "Public monitors",
+      "up": "Up",
+      "down": "Down",
+      "checks_performed": "Checks performed"
+    },
+    "recent": {
+      "title": "Your recent submissions",
+      "forget": "forget"
+    },
+    "community_watch": {
+      "title": "Community watch",
+      "refresh_status": "10 random monitored targets · auto-juggling every 10s"
+    },
+    "learn": {
+      "title": "Build a steadier website",
+      "cta": "Explore courses →",
+      "hint": "Practical lessons for VPS, cloud, and self hosting, plus Cloudflare Tunnel and Nginx with Certbot. Open any monitor to compare its last 24 hours, 7 days, or 30 days."
+    }
+  },
+  "dashboard": {
+    "title": "My monitors",
+    "hint": "Private to your account",
+    "empty": "You have no monitors yet. Add one below – it will be private to your account."
+  },
+  "courses": {
+    "eyebrow": "The uptime field guide",
+    "title": "Keep your website steady.",
+    "intro": "Learn to prevent common outages, recover faster, and measure the result. Five practical courses take you from a single server to a more resilient deployment.",
+    "meta": {
+      "free": "5 free courses",
+      "level": "Beginner → intermediate",
+      "start": "Put your learning to work →"
+    },
+    "catalog": {
+      "vps": {
+        "number": "01 / VPS",
+        "title": "Keep a VPS running",
+        "description": "Service recovery, capacity & safe releases",
+        "lessons": "3 lessons · 25 min with practice →"
+      },
+      "cloud": {
+        "number": "02 / Cloud",
+        "title": "Design for failure",
+        "description": "Health checks, redundancy & recovery",
+        "lessons": "3 lessons · 25 min with practice →"
+      },
+      "self_hosting": {
+        "number": "03 / Self hosting",
+        "title": "Make home hosting reliable",
+        "description": "Power, containers & tested backups",
+        "lessons": "3 lessons · 25 min with practice →"
+      },
+      "cloudflare_tunnel": {
+        "number": "04 / Networking",
+        "title": "Set up Cloudflare Tunnel",
+        "description": "A stable public hostname for your service",
+        "lessons": "3 lessons · 20 min with practice →"
+      },
+      "nginx_certbot": {
+        "number": "05 / HTTPS",
+        "title": "Nginx + Certbot on a VPS",
+        "description": "Reverse proxy, certificates & renewal",
+        "lessons": "3 lessons · 30 min with practice →"
+      }
+    },
+    "summary": {
+      "vps": {
+        "title": "Keep a VPS running",
+        "hint": "Service recovery, capacity, and safe releases"
+      },
+      "cloud": {
+        "title": "Design for failure",
+        "hint": "Health checks, redundancy, and recovery"
+      },
+      "self_hosting": {
+        "title": "Make home hosting reliable",
+        "hint": "Power, containers, and tested backups"
+      },
+      "cloudflare_tunnel": {
+        "title": "Set up Cloudflare Tunnel",
+        "hint": "Publish an app on a VPS or home server"
+      },
+      "nginx_certbot": {
+        "title": "Nginx + Certbot on a VPS",
+        "hint": "Serve a public HTTPS site and test certificate renewal"
+      }
+    },
+    "course_complete": "Mark complete"
+  },
+  "login": {
+    "title": "Welcome back",
+    "tabs": {
+      "login": "Login",
+      "register": "Register"
+    },
+    "fields": {
+      "email": "Email",
+      "password": "Password"
+    },
+    "submit": "Login",
+    "hint": "Passwords are hashed with argon2id. Your session is an HTTP-only cookie.",
+    "why_register": "Why register?",
+    "checklist": {
+      "private_monitors": "Private monitors, hidden from the community watch",
+      "pause_edit_delete": "Pause, edit and delete from your dashboard",
+      "email_alerts": "Email alerts when a target goes down, and when it recovers",
+      "history": "30 days of check history instead of 48 hours"
+    },
+    "prefer_anonymous": "Prefer not to sign up? Monitor anonymously from the landing page."
+  },
+  "privacy": {
+    "title": "Privacy Policy",
+    "intro": "Learn how Uptime Medics protects your monitoring data with complete self-hosted isolation.",
+    "platform": "100% Fully Self-Hosted Platform:",
+    "platform_desc": "Uptime Medics is entirely self-hosted on private infrastructure. Your data does not go anywhere: probe logs, target URLs, health states, and user details are never sold, shared, or sent to external data brokers or telemetry clouds.",
+    "effective_date": "Effective Date: November 1, 2026 · Version 1.1",
+    "sections": {
+      "overview": {
+        "title": "1. Overview & Local Data Boundary",
+        "desc": "Uptime Medics runs an automated probe scheduler and local SQLite/PostgreSQL storage. All probe pings, HTTP head checks, and response timing calculations originate and terminate strictly on our self-hosted servers."
+      },
+      "monitors": {
+        "title": "2. Monitored Targets & Anonymity",
+        "items": {
+          "anonymous": "Anonymous Monitors: Public monitors created on the landing page maintain 48 hours of check history visible on the public dashboard.",
+          "registered": "Registered Accounts: Optional accounts store your email and argon2id password hash for private monitors, alerts, and 30-day incident retention.",
+          "no_cookies": "No Invasive Cookies: We only issue a secure, HTTP-only session cookie for authenticated users. No advertising or third-party surveillance cookies exist."
+        }
+      },
+      "ai": {
+        "title": "3. No Artificial Intelligence / Third-Party AI Models",
+        "desc": "Uptime Medics does not utilize AI inference or external AI APIs. We do not dispatch target URLs, downtime metrics, or server logs to OpenRouter or any third-party AI provider. All probes and state machines operate with deterministic Rust code."
+      },
+      "deletion": {
+        "title": "4. Data Deletion",
+        "desc": "You can delete private monitors or request full account purge at any time from your dashboard."
+      },
+      "contact": {
+        "title": "5. Contact & Privacy Requests",
+        "desc": "For questions, inquiries, or data deletion requests regarding this self-hosted service, please contact us at nevatalapp@gmail.com."
+      }
+    }
+  },
+  "terms": {
+    "title": "Terms of Service",
+    "intro": "The rules and acceptable use requirements governing Uptime Medics monitoring.",
+    "platform": "Self-Hosted Monitoring Infrastructure:",
+    "platform_desc": "Uptime Medics is provided as an open, self-hosted utility. By scheduling checks or registering monitors on this system, you agree to these acceptable use rules.",
+    "effective_date": "Effective Date: November 1, 2026 · Version 1.1",
+    "sections": {
+      "permitted": {
+        "title": "1. Permitted Use",
+        "desc": "You may schedule periodic uptime health checks against domains and web services you own or have permission to monitor."
+      },
+      "prohibited": {
+        "title": "2. Prohibited Probing & Abuse",
+        "desc": "You strictly agree NOT to use Uptime Medics to target localhost loops, internal private IP ranges (SSRF protections are actively enforced), or conduct distributed denial-of-service (DDoS) amplification attacks against third-party systems."
+      },
+      "disclaimer": {
+        "title": "3. Disclaimer of Warranties",
+        "desc": "Uptime Medics is provided \"as is\" without warranty. While our probe scheduler strives for continuous telemetry, we do not warrant uninterrupted alert delivery or zero false-positive downtime detection."
+      },
+      "modifications": {
+        "title": "4. Modifications & Enforcement",
+        "desc": "We reserve the right to pause or permanently remove abusive monitors violating these guidelines without prior notification."
+      },
+      "contact": {
+        "title": "5. Legal Notices & Contact",
+        "desc": "For terms inquiries, DMCA notices, or abuse reports, please contact us at nevatalapp@gmail.com."
+      }
+    }
+  },
+  "modals": {
+    "edit_monitor": "Edit monitor",
+    "save_changes": "Save changes",
+    "delete_monitor": "Delete monitor",
+    "logs_modal": "Uptime history",
+    "history_ranges": {
+      "24h": "24 hours",
+      "7d": "7 days",
+      "30d": "30 days"
+    }
+  },
+  "footer": {
+    "description": "Uptime Medics · Anonymous monitors are public and keep 48 hours of history · Incidents open after 2 consecutive failures ·",
+    "privacy_policy": "Privacy Policy",
+    "terms_of_service": "Terms of Service",
+    "educational_purpose": "This project is under nevatal.id for educational purposes."
+  }
+}

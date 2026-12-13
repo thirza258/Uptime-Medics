@@ -1,0 +1,208 @@
+{
+  "ui": {
+    "header": {
+      "brand": "Uptime Medics",
+      "tagline": "快速极简的 uptime 监控"
+    },
+    "nav": {
+      "community": "社区",
+      "dashboard": "仪表盘",
+      "courses": "课程"
+    },
+    "auth_actions": {
+      "login": "登录",
+      "register": "注册"
+    }
+  },
+  "landing": {
+    "stats": {
+      "public_monitors": "公共监控",
+      "up": "上",
+      "down": "下",
+      "checks_performed": "已执行检查"
+    },
+    "recent": {
+      "title": "你的最新提交",
+      "forget": "忘记"
+    },
+    "community_watch": {
+      "title": "社区监控",
+      "refresh_status": "10 个随机监控目标 · 每10秒自动轮换"
+    },
+    "learn": {
+      "title": "构建更稳定的网站",
+      "cta": "浏览课程 →",
+      "hint": "VPS、云端和自托管的实践课程，以及 Cloudflare Tunnel 和带 Certbot 的 Nginx. 打开任何监控器来比较其最近 24 小时、7 天或 30 天的数据。"
+    }
+  },
+  "dashboard": {
+    "title": "我的监控",
+    "hint": "仅对您的账户私有",
+    "empty": "您还没有监控。在下面添加一个——它将仅对您的账户私有。"
+  },
+  "courses": {
+    "eyebrow": "uptime 实战指南",
+    "title": "让您的网站保持稳定。",
+    "intro": "学习如何防止常见故障、更快恢复并测量结果。五门实践课程带您从单台服务器过渡到更具弹性的部署。",
+    "meta": {
+      "free": "5 门免费课程",
+      "level": "入门 → 中级",
+      "start": "把学习付诸实践 →"
+    },
+    "catalog": {
+      "vps": {
+        "number": "01 / VPS",
+        "title": "保持 VPS 运行",
+        "description": "Service recovery, capacity & safe releases",
+        "lessons": "3 课时 · 25 分钟实践 →"
+      },
+      "cloud": {
+        "number": "02 / Cloud",
+        "title": "设计以容错",
+        "description": "Health checks, redundancy & recovery",
+        "lessons": "3 课时 · 25 分钟实践 →"
+      },
+      "self_hosting": {
+        "number": "03 / Self hosting",
+        "title": "让家庭托管更可靠",
+        "description": "Power, containers & tested backups",
+        "lessons": "3 课时 · 25 分钟实践 →"
+      },
+      "cloudflare_tunnel": {
+        "number": "04 / Networking",
+        "title": "搭建 Cloudflare Tunnel",
+        "description": "A stable public hostname for your service",
+        "lessons": "3 课时 · 20 分钟实践 →"
+      },
+      "nginx_certbot": {
+        "number": "05 / HTTPS",
+        "title": "Nginx + Certbot on a VPS",
+        "description": "Reverse proxy, certificates & renewal",
+        "lessons": "3 课时 · 30 分钟实践 →"
+      }
+    },
+    "summary": {
+      "vps": {
+        "title": "保持 VPS 运行",
+        "hint": "Service recovery, capacity, and safe releases"
+      },
+      "cloud": {
+        "title": "设计以容错",
+        "hint": "Health checks, redundancy, and recovery"
+      },
+      "self_hosting": {
+        "title": "让家庭托管更可靠",
+        "hint": "Power, containers, and tested backups"
+      },
+      "cloudflare_tunnel": {
+        "title": "搭建 Cloudflare Tunnel",
+        "hint": "Publish an app on a VPS or home server"
+      },
+      "nginx_certbot": {
+        "title": "Nginx + Certbot on a VPS",
+        "hint": "Serve a public HTTPS site and test certificate renewal"
+      }
+    },
+    "course_complete": "标记完成"
+  },
+  "login": {
+    "title": "欢迎回来",
+    "tabs": {
+      "login": "登录",
+      "register": "注册"
+    },
+    "fields": {
+      "email": "电子邮箱",
+      "password": "密码"
+    },
+    "submit": "登录",
+    "hint": "密码使用 argon2id 哈希。您的会话是 HTTP-only cookie。",
+    "why_register": "为什么要注册?",
+    "checklist": {
+      "private_monitors": "私有监控，隐藏在社区监控之外",
+      "pause_edit_delete": "暂停、编辑和删除来自您的仪表盘",
+      "email_alerts": "电子邮件警报当目标 down，以及当它恢复",
+      "history": "30 天检查历史而不是 48 小时"
+    },
+    "prefer_anonymous": "不想注册？从登录页面匿名监控。"
+  },
+  "privacy": {
+    "title": "隐私政策",
+    "intro": "了解 Uptime Medics 如何用完全 self-hosted 的隔离保护您的监控数据。",
+    "platform": "100% 完全 self-hosted 平台：",
+    "platform_desc": "Uptime Medics 完全 self-hosted 在私有基础设施上。您的数据 never goes anywhere：probe logs, target URLs, health states, and user details are never sold, shared, or sent to external data brokers or telemetry clouds.",
+    "effective_date": "生效日期：2026 年 11 月 1 日 · 版本 1.1",
+    "sections": {
+      "overview": {
+        "title": "1. 概览 & 本地数据边界",
+        "desc": "Uptime Medics 运行自动探测调度员和 local SQLite/PostgreSQL storage. All probe pings, HTTP head checks, and response timing calculations originate and terminate strictly on our self-hosted servers."
+      },
+      "monitors": {
+        "title": "2. 监控目标 & 匿名性",
+        "items": {
+          "anonymous": "Anonymous Monitors: Public monitors created on the landing page maintain 48 hours of check history visible on the public dashboard.",
+          "registered": "Registered Accounts: Optional accounts store your email and argon2id password hash for private monitors, alerts, and 30-day incident retention.",
+          "no_cookies": "No Invasive Cookies: We only issue a secure, HTTP-only session cookie for authenticated users. No advertising or third-party surveillance cookies exist."
+        }
+      },
+      "ai": {
+        "title": "3. 没有人工智能 / 第三方 AI 模型",
+        "desc": "Uptime Medics 不利用 AI 推理或外部 AI API。我们不派遣目标 URL、停机指标或服务器日志到 OpenRouter 或任何第三方 AI 提供商。所有探测和状态机器使用确定性 Rust 代码。"
+      },
+      "deletion": {
+        "title": "4. 数据删除",
+        "desc": "您可以删除私有监控或随时请求完全帐户清理。"
+      },
+      "contact": {
+        "title": "5. 联系 & 隐私请求",
+        "desc": "对于关于此 self-hosted 服务的疑问、询问或数据删除请求，请联系我们 nevatalapp@gmail.com。"
+      }
+    }
+  },
+  "terms": {
+    "title": "服务条款",
+    "intro": "规则和可接受使用要求管理 Uptime Medics 监控。",
+    "platform": "Self-Hosted Monitoring Infrastructure:",
+    "platform_desc": "Uptime Medics 作为一个 open-source，self-hosted 公用实用程序提供。通过调度检查或在该系统中注册监控，即表示您同意这些可接受使用规则。",
+    "effective_date": "生效日期：2026 年 11 月 1 日 · 版本 1.1",
+    "sections": {
+      "permitted": {
+        "title": "1. 允许使用",
+        "desc": "您可以安排周期性 uptime health checks 对 domains 和 web services 您拥有或有权限监控。"
+      },
+      "prohibited": {
+        "title": "2. 禁止探测 & 滥用",
+        "desc": "您严格同意 NOT 使用 Uptime Medics 来 target localhost loops, internal private IP ranges (SSRF protections are actively enforced), or conduct distributed denial-of-service (DDoS) amplification attacks against third-party systems."
+      },
+      "disclaimer": {
+        "title": "3. 免责声明",
+        "desc": "Uptime Medics 提供 'as is' 没有保证。虽然 our probe scheduler 力求 continuous telemetry，我们不担保 uninterrupted alert delivery 或 zero false-positive downtime detection。"
+      },
+      "modifications": {
+        "title": "4. 修改 & 执行",
+        "desc": "我们保留权利暂停或 permanent 移除 abusive monitors violating these guidelines without prior notification。"
+      },
+      "contact": {
+        "title": "5. 法律通知 & 联系",
+        "desc": "对于 terms inquiries, DMCA notices，或 abuse reports，请联系我们 nevatalapp@gmail.com。"
+      }
+    }
+  },
+  "modals": {
+    "edit_monitor": "编辑监控",
+    "save_changes": "保存更改",
+    "delete_monitor": "删除监控",
+    "logs_modal": " uptime 历史",
+    "history_ranges": {
+      "24h": "24 小时",
+      "7d": "7 天",
+      "30d": "30 天"
+    }
+  },
+  "footer": {
+    "description": "Uptime Medics · 公共监控保存 48 小时历史 · Incidents open after 2 consecutive failures ·",
+    "privacy_policy": "隐私政策",
+    "terms_of_service": "服务条款",
+    "educational_purpose": "本项目 under nevatal.id 供教育目的。"
+  }
+}
